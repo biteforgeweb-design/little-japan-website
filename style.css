@@ -1,0 +1,184 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#070707;
+  color:white;
+  overflow-x:hidden;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  background:#050505;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.navbar{
+  width:90%;
+  margin:auto;
+  height:90px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#d91f26;
+  font-size:1.8rem;
+  font-weight:800;
+}
+
+.nav-links{
+  display:flex;
+  gap:2rem;
+  list-style:none;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#d91f26;
+}
+.page-hero{
+  height:60vh;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  margin-top:90px;
+}
+
+.menu-hero{
+  background:url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1800&auto=format&fit=crop') center/cover;
+}
+
+.gallery-hero{
+  background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1800&auto=format&fit=crop') center/cover;
+}
+
+.contact-hero{
+  background:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1800&auto=format&fit=crop') center/cover;
+}
+
+.page-hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.page-hero-content span{
+  color:#d91f26;
+  letter-spacing:4px;
+}
+
+.page-hero-content h1{
+  font-size:4rem;
+  margin-top:1rem;
+}
+.opening-hours-section{
+  padding:100px 10%;
+}
+
+.hours-box{
+  background:#111;
+  border-radius:30px;
+  padding:60px;
+  text-align:center;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.hours-box span{
+  color:#d91f26;
+  letter-spacing:4px;
+}
+
+.hours-box h2{
+  font-size:3rem;
+  margin:1rem 0 3rem;
+}
+
+.hours-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:2rem;
+}
+
+.hour-card{
+  background:#1a1a1a;
+  padding:30px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.hour-card:hover{
+  transform:translateY(-10px);
+}
+
+.hour-card h3{
+  color:#d91f26;
+  margin-bottom:1rem;
+}
+
+.restaurant-story{
+  padding:120px 10%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:5rem;
+}
+
+.story-left img{
+  width:100%;
+  height:700px;
+  object-fit:cover;
+  border-radius:30px;
+}
+
+.story-right span{
+  color:#d91f26;
+  letter-spacing:4px;
+}
+
+.story-right h2{
+  font-size:4rem;
+  margin:1rem 0 2rem;
+}
+
+.story-right p{
+  color:#bbb;
+  line-height:1.9;
+  margin-bottom:1.5rem;
+}
+
+.story-stats{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-top:2rem;
+}
+
+.story-stat{
+  background:#111;
+  padding:25px;
+  border-radius:20px;
+}
+
+.story-stat h3{
+  color:#d91f26;
+  margin-bottom:10px;
+}
